@@ -230,31 +230,90 @@ function prepararNoticias() {
   });
   carrossel.rodar();
 }
-/* ---------- carrossel "Viva a UniAraguaia" ---------- */
+/* ---------- carrossel "Viva a UniAraguaia": um cartão no centro e os vizinhos nas laterais ---------- */
 function prepararDestaques() {
   buscarTodos('.slides').forEach(caixa => {
-    const trilho = buscar('.slides-trilho', caixa);
-    const cartoes = buscarTodos('.slide', trilho);
+    const cartoes = buscarTodos('.slide', caixa);
     const pontos = buscarTodos('.slides-pontos button', caixa);
     if (!cartoes.length) {
       return;
     }
-    const carrossel = criarCarrossel({
-      trilho,
-      quantidade: cartoes.length,
-      larguraDoPasso: () => cartoes[0].getBoundingClientRect().width + 12,
-      aoMudar: posicao => pontos.forEach((ponto, indice) => ponto.setAttribute('aria-current', String(indice === posicao))),
-    });
+    const total = cartoes.length;
+    const ordemDoTab = { true: 0, false: -1 };
+    let atual = 0;
+    let relogio = null;
+    const lugarDo = indice => {
+      const distancia = (indice - atual + total) % total;
+      if (distancia === 0) {
+        return 'centro';
+      }
+      if (distancia === 1) {
+        return 'direita';
+      }
+      if (distancia === total - 1) {
+        return 'esquerda';
+      }
+      return 'fora';
+    };
+    const irPara = posicao => {
+      atual = (posicao + total) % total;
+      cartoes.forEach((cartao, indice) => {
+        const lugar = lugarDo(indice);
+        const noCentro = lugar === 'centro';
+        cartao.dataset.lugar = lugar;
+        cartao.setAttribute('aria-hidden', String(!noCentro));
+        buscarTodos('a', cartao).forEach(link => link.tabIndex = ordemDoTab[noCentro]);
+      });
+      pontos.forEach((ponto, indice) => ponto.setAttribute('aria-current', String(indice === atual)));
+    };
+    const parar = () => clearInterval(relogio);
+    const rodar = () => {
+      parar();
+      if (!preferePoucoMovimento()) {
+        relogio = setInterval(() => irPara(atual + 1), 6000);
+      }
+    };
     const eParar = acao => () => {
       acao();
-      carrossel.parar();
+      parar();
     };
 
-    pontos.forEach((ponto, indice) => ponto.addEventListener('click', eParar(() => carrossel.irPara(indice))));
-    const andarPara = { '1': carrossel.avancar, '-1': carrossel.voltar };
-    buscarTodos('.slides-seta', caixa).forEach(seta => seta.addEventListener('click', eParar(andarPara[seta.dataset.dir])));
-    carrossel.rodar();
-    ['touchstart', 'pointerdown', 'focusin'].forEach(evento => caixa.addEventListener(evento, carrossel.parar, { passive: true }));
+    caixa.classList.add('palco');
+    pontos.forEach((ponto, indice) => ponto.addEventListener('click', eParar(() => irPara(indice))));
+    const passo = { '1': 1, '-1': -1 };
+    buscarTodos('.slides-seta', caixa).forEach(seta => seta.addEventListener('click', eParar(() => irPara(atual + passo[seta.dataset.dir]))));
+    cartoes.forEach((cartao, indice) => cartao.addEventListener('click', evento => {
+      if (cartao.dataset.lugar !== 'centro') {
+        evento.preventDefault();
+        irPara(indice);
+        parar();
+      }
+    }));
+    let inicioDoToque = null;
+    caixa.addEventListener('pointerdown', evento => { inicioDoToque = evento.clientX; parar(); });
+    caixa.addEventListener('pointerup', evento => {
+      if (inicioDoToque === null) {
+        return;
+      }
+      const arraste = evento.clientX - inicioDoToque;
+      inicioDoToque = null;
+      if (Math.abs(arraste) > 40) {
+        irPara(atual - Math.sign(arraste));
+      }
+    });
+    caixa.addEventListener('keydown', evento => {
+      if (evento.key === 'ArrowRight') {
+        irPara(atual + 1);
+        parar();
+      }
+      if (evento.key === 'ArrowLeft') {
+        irPara(atual - 1);
+        parar();
+      }
+    });
+    caixa.addEventListener('focusin', parar);
+    irPara(0);
+    rodar();
   });
 }
 /* ---------- links de páginas que ainda não existem no protótipo ---------- */
