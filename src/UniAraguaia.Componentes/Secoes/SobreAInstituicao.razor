@@ -1,0 +1,18 @@
+@* "Genuinamente goiana": foto da entrada, texto e os três números principais. *@
+<section class="sec alt inst" aria-labelledby="h-sobre">
+    <p class="sobre-t a">@Textos.InstituicaoChapeu</p>
+    <h2 id="h-sobre" class="a" style="--d:.08s">@Textos.InstituicaoTitulo</h2>
+    <div class="a-rev"><img class="foto-entrada" src="img/predio-com-alunos.webp" alt="@Textos.InstituicaoFotoAlternativo" loading="lazy"></div>
+    <p class="a">@Textos.InstituicaoTexto</p>
+    <div class="numeros">
+        <div class="a-pop" style="--d:0s"><strong data-num="5">@Textos.SeloNota</strong><span>@Textos.NumeroConceito</span></div>
+        <div class="a-pop" style="--d:.1s"><strong data-num="@TotalDeCursos">@TotalDeCursos</strong><span>@Textos.NumeroCursos</span></div>
+        <div class="a-pop" style="--d:.2s"><strong data-num="@AnoDeFundacao">@AnoDeFundacao</strong><span>@Textos.NumeroFundacao</span></div>
+    </div>
+</section>
+
+@code {
+    [Parameter, EditorRequired] public int TotalDeCursos { get; set; }
+
+    [Parameter, EditorRequired] public int AnoDeFundacao { get; set; }
+}

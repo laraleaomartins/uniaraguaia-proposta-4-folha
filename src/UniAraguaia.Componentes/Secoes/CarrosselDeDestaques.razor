@@ -1,0 +1,35 @@
+@* "Viva a UniAraguaia": cartões que deslizam para o lado, com setas e bolinhas. *@
+<section class="sec" aria-labelledby="h-dest">
+    <p class="sobre-t a">@Textos.DestaquesChapeu</p>
+    <h2 id="h-dest" class="a" style="--d:.08s">@Textos.DestaquesTitulo</h2>
+    <div class="slides">
+        <div class="slides-trilho">
+            @foreach (var (destaque, posicao) in Destaques.Select((destaque, posicao) => (destaque, posicao)))
+            {
+                <article class="slide" aria-label="@string.Format(Textos.NoticiaPosicao, posicao + 1, Destaques.Count)">
+                    <img src="@destaque.Imagem" alt="" loading="lazy">
+                    <div>
+                        <span class="et">@destaque.Etiqueta</span>
+                        <h3>@destaque.Titulo</h3>
+                        <p>@destaque.Texto</p>
+                        <LinkDoSite Link="destaque.Acao">@destaque.Acao.Texto <Icone Nome="seta" /></LinkDoSite>
+                    </div>
+                </article>
+            }
+        </div>
+        <div class="slides-nav">
+            <button type="button" class="slides-seta" data-dir="-1" aria-label="@Textos.DestaqueAnterior"><Icone Nome="anterior" /></button>
+            <div class="slides-pontos">
+                @for (var numero = 1; numero <= Destaques.Count; numero++)
+                {
+                    <button type="button" aria-label="@string.Format(Textos.DestaqueNumero, numero)"></button>
+                }
+            </div>
+            <button type="button" class="slides-seta" data-dir="1" aria-label="@Textos.DestaqueProximo"><Icone Nome="proximo" /></button>
+        </div>
+    </div>
+</section>
+
+@code {
+    [Parameter, EditorRequired] public IReadOnlyList<Destaque> Destaques { get; set; } = [];
+}
