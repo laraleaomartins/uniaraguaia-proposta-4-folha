@@ -159,7 +159,7 @@ border-radius:var(--r-lg) var(--r-sm) var(--r-lg) var(--r-sm);background:var(--v
  .cab-nav a:hover{opacity:1}.cab-nav a:hover::after{transform:scaleX(1)}
  .sec{padding:96px 24px}
  .barra-fixa{left:auto;right:24px;width:420px}
- .lista{display:grid;grid-template-columns:1fr 1fr}.lista li+li button{border-top:0}.lista li button{border-bottom:1px solid var(--linha)}
+ .lista{display:grid;grid-template-columns:1fr 1fr}.lista li+li a{border-top:0}.lista li a{border-bottom:1px solid var(--linha)}
  .final .ano,.final-c .ano{font-size:200px}
 }
 
