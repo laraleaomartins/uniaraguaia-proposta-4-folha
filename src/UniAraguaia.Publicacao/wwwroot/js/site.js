@@ -1,4 +1,4 @@
-/* Interações da página inicial da UniAraguaia.
+/* Interações das páginas do site da UniAraguaia (a inicial e as internas).
    Cada bloco cuida de uma parte da tela. Os textos mostrados vêm do arquivo de recursos
    (Textos.resx), enviados pela página no bloco <script id="textos-script">. */
 
@@ -14,13 +14,6 @@ const jeitoDeRolar = () => {
 };
 const formatar = (modelo, ...valores) => valores.reduce((texto, valor, posicao) => texto.replace(`{${posicao}}`, valor), modelo);
 const semAcento = texto => texto.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
-const seHouver = (valor, montar) => {
-  if (!valor) {
-    return '';
-  }
-  return montar(valor);
-};
-const protegerHtml = texto => String(texto).replace(/[&<>"]/g, letra => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[letra]));
 
 const TEXTOS = lerJson('textos-script');
 
@@ -67,8 +60,6 @@ function criarCarrossel({ trilho, quantidade, larguraDoPasso, aoMudar }) {
   marcar(0);
   return { irPara, avancar: () => irPara(atual + 1), voltar: () => irPara(atual - 1), parar, rodar };
 }
-const CURSOS = lerJson('dados-cursos');
-
 /* ---------- menu lateral ---------- */
 function prepararMenu() {
   const menu = buscar('#menu');
@@ -145,49 +136,6 @@ function prepararCatalogo() {
     filtrar();
   }));
   filtrar();
-}
-
-/* ---------- folha de detalhes do curso ---------- */
-function prepararFolhaDoCurso() {
-  const folha = buscar('#folha');
-  const corpo = buscar('.folha-corpo');
-
-  const linhaDaFicha = (rotulo, valor) => seHouver(valor, texto => `<li><span>${rotulo}</span><strong>${protegerHtml(texto)}</strong></li>`);
-  const emblema = curso => seHouver(curso.emblema, imagem => `<img src="${imagem}" alt="" width="64" height="64">`);
-  const apresentacao = curso => seHouver(curso.apresentacao, texto => `<p class="f-txt">${protegerHtml(texto)}</p>`);
-  const professores = curso => seHouver(curso.professores, total => `<p class="f-prof">${formatar(TEXTOS.folhaProfessores, total)}</p>`);
-
-  const abrir = posicao => {
-    const curso = CURSOS[posicao];
-    const ficha = linhaDaFicha(TEXTOS.folhaTitulacao, curso.titulacao)
-      + linhaDaFicha(TEXTOS.folhaDuracao, curso.duracao)
-      + linhaDaFicha(TEXTOS.folhaLocal, curso.local);
-
-    corpo.innerHTML = `
-      <div class="f-topo">${emblema(curso)}<div><span class="f-chip">${protegerHtml(curso.modalidade)}</span><h2 id="folha-tit">${protegerHtml(curso.nome)}</h2></div></div>
-      <ul class="f-ficha">${ficha}</ul>${apresentacao(curso)}${professores(curso)}
-      <div class="f-acoes">
-        <a class="f-bt f-bt1" href="${curso.enderecoDaInscricao}" target="_blank" rel="noopener">${protegerHtml(curso.textoDaInscricao)}</a>
-        <a class="f-bt f-bt2" href="${TEXTOS.enderecoWhatsApp}" target="_blank" rel="noopener">${TEXTOS.folhaWhatsApp}</a>
-        <a class="f-link" href="#nao-prototipada">${TEXTOS.folhaPaginaCompleta}</a>
-      </div>`;
-    folha.showModal();
-    document.body.classList.add('trava');
-  };
-
-  folha.addEventListener('close', () => document.body.classList.remove('trava'));
-  folha.addEventListener('click', evento => {
-    if (evento.target === folha) {
-      folha.close();
-    }
-  });
-  buscar('[data-folha-fecha]').addEventListener('click', () => folha.close());
-  document.addEventListener('click', evento => {
-    const botao = evento.target.closest('[data-curso]');
-    if (botao) {
-      abrir(Number(botao.dataset.curso));
-    }
-  });
 }
 
 /* ---------- carrossel de notícias do topo ---------- */
@@ -316,22 +264,6 @@ function prepararDestaques() {
     rodar();
   });
 }
-/* ---------- links de páginas que ainda não existem no protótipo ---------- */
-function prepararAvisoDePaginaNaoPrototipada() {
-  const aviso = buscar('.aviso');
-  let relogio;
-  document.addEventListener('click', evento => {
-    const link = evento.target.closest('a[href="#nao-prototipada"]');
-    if (!link) {
-      return;
-    }
-    evento.preventDefault();
-    aviso.hidden = false;
-    clearTimeout(relogio);
-    relogio = setTimeout(() => { aviso.hidden = true; }, 3200);
-  });
-}
-
 /* ---------- barra fixa que aparece quando o topo sai da tela ---------- */
 function prepararBarraFixa() {
   const barra = buscar('.barra-fixa');
@@ -378,7 +310,7 @@ function prepararTituloPorPalavras() {
   if (preferePoucoMovimento()) {
     return;
   }
-  buscarTodos('.heroi h1').forEach(titulo => {
+  buscarTodos('.heroi h1,.pi-heroi h1').forEach(titulo => {
     titulo.setAttribute('aria-label', titulo.textContent.trim());
     const pedacosDeTexto = [];
     const caminhante = document.createTreeWalker(titulo, NodeFilter.SHOW_TEXT);
@@ -414,6 +346,31 @@ function criarPalavra(texto, posicao) {
   palavra.style.setProperty('--i', posicao);
   caixa.append(palavra);
   return caixa;
+}
+
+/* ---------- arte do curso: o desenho se forma uma vez e fica pronto na tela ----------
+   O vídeo termina se apagando; por isso ele para um pouco antes do fim, com o desenho completo.
+   Quem prefere pouco movimento já vê o desenho pronto, sem animação. */
+function prepararArteDoCurso() {
+  const SEGUNDOS_ANTES_DO_FIM = 0.9;
+  buscarTodos('[data-arte]').forEach(video => {
+    const pontoFinal = () => video.duration - SEGUNDOS_ANTES_DO_FIM;
+    if (preferePoucoMovimento()) {
+      video.pause();
+      const mostrarPronto = () => { video.currentTime = pontoFinal(); };
+      if (video.readyState >= 1) {
+        mostrarPronto();
+        return;
+      }
+      video.addEventListener('loadedmetadata', mostrarPronto, { once: true });
+      return;
+    }
+    video.addEventListener('timeupdate', () => {
+      if (video.currentTime >= pontoFinal()) {
+        video.pause();
+      }
+    });
+  });
 }
 
 /* ---------- cabeçalho ganha sombra quando a página rola ---------- */
@@ -493,13 +450,12 @@ function prepararExtras() {
 
 prepararTituloPorPalavras();
 prepararSombraDoCabecalho();
+prepararArteDoCurso();
 prepararCascata();
 prepararMenu();
 prepararCatalogo();
-prepararFolhaDoCurso();
 prepararNoticias();
 prepararDestaques();
-prepararAvisoDePaginaNaoPrototipada();
 prepararBarraFixa();
 prepararAnimacoes();
 prepararExtras();

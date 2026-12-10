@@ -1,0 +1,217 @@
+{
+  "endereco": "cursostecnicos/tecnico_multimeios_didaticos",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/cursostecnicos/tecnico_multimeios_didaticos.php",
+  "area": "Cursos técnicos",
+  "titulo": "Multimeios Didáticos",
+  "tipo": "curso",
+  "ficha": [
+    {
+      "rotulo": "Duração",
+      "valor": "1,5 ano, 3 módulos semestrais (1.200 horas)"
+    },
+    {
+      "rotulo": "Local",
+      "valor": "Presencial, na Unidade Bueno (Av. T-10, nº 1.047, Setor Bueno, Goiânia)"
+    },
+    {
+      "rotulo": "Requisito",
+      "valor": "Estar cursando ou ter concluído o Ensino Médio"
+    },
+    {
+      "rotulo": "Autorização",
+      "valor": "Portaria SETEC/MEC Nº 51, de 29 de dezembro de 2025"
+    },
+    {
+      "rotulo": "Coordenação",
+      "valor": "Érica Sandoval Garcêz (<a href=\"mailto:erica.garcez@uniaraguaia.edu.br\">erica.garcez@uniaraguaia.edu.br</a>)"
+    }
+  ],
+  "acoes": [],
+  "blocos": [
+    {
+      "tipo": "imagem",
+      "src": "https://www.uniaraguaia.edu.br/cursostecnicos/assets/img/gallery/Tecnico_Multimeios_Didaticos.jpg",
+      "alt": ""
+    },
+    {
+      "tipo": "texto",
+      "html": "Curso para quem gosta de tecnologia e educação e quer trabalhar produzindo vídeos, jogos e materiais digitais para escolas, cursos e empresas. O aluno aprende produção de material digital, gamificação, acessibilidade e suporte a professores no uso de tecnologias.<br><br> <strong>Para quem é:</strong> Quem já trabalha em escolas e quer se especializar em tecnologia educacional, quem gosta de produção de conteúdo e quem quer atuar com cursos on-line."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Professores"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Érica Sandoval Garcêz (coordenação)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Aline Helena da Silva Cruz"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Ariane Carreiro de Sousa"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Elaine Nicolodi"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Mayra Drogomirecki Dourado"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Sandra Maria de Oliveira."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Porque fazer este curso"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Formação técnica alinhada ao Catálogo Nacional de Cursos Técnicos do MEC."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Aulas práticas em laboratório de informática multimídia, com câmeras e recursos para produção e edição de vídeo."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Conteúdos atuais, como jogos educacionais, gamificação, produção de material digital e metodologias ativas."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Conclusão em 1 ano e meio. Possibilidade de cursar junto com o Ensino Médio."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Onde o aluno pode trabalhar"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Escolas, universidades e cursos livres."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Instituições de ensino a distância."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Empresas de tecnologia educacional."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Produtoras de conteúdo digital."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Centros de treinamento e formação profissional."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Atuação autônoma."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Módulos e disciplinas"
+    },
+    {
+      "tipo": "matriz",
+      "grupos": [
+        {
+          "titulo": "Módulo I: (240h)",
+          "disciplinas": [
+            {
+              "nome": "Gestão Educacional",
+              "carga": "75h"
+            },
+            {
+              "nome": "Tecnologia da Informação e Comunicação na Educação",
+              "carga": "45h"
+            },
+            {
+              "nome": "Fundamentos da Educação Especial",
+              "carga": "60h"
+            },
+            {
+              "nome": "Língua Brasileira de Sinais (Libras)",
+              "carga": "60h, EaD"
+            }
+          ]
+        },
+        {
+          "titulo": "Módulo II (420h)",
+          "disciplinas": [
+            {
+              "nome": "Práticas de Linguagem",
+              "carga": "60h, EaD"
+            },
+            {
+              "nome": "Introdução à Psicologia para Técnicos em Educação",
+              "carga": "60h"
+            },
+            {
+              "nome": "Sociedade e Tecnologia",
+              "carga": "48h"
+            },
+            {
+              "nome": "Diversidade e Inclusão",
+              "carga": "60h, EaD"
+            },
+            {
+              "nome": "Multimeios na Educação",
+              "carga": "72h"
+            },
+            {
+              "nome": "Segurança, Meio Ambiente e Saúde",
+              "carga": "60h"
+            },
+            {
+              "nome": "Tecnologias Educacionais",
+              "carga": "60h"
+            }
+          ]
+        },
+        {
+          "titulo": "Módulo III (540h)",
+          "disciplinas": [
+            {
+              "nome": "Jogos Educacionais e Gamificação",
+              "carga": "88h"
+            },
+            {
+              "nome": "Práticas Curriculares e Metodológicas",
+              "carga": "72h"
+            },
+            {
+              "nome": "Legislação e Ética",
+              "carga": "60h, EaD"
+            },
+            {
+              "nome": "Produção de Material Digital",
+              "carga": "88h"
+            },
+            {
+              "nome": "Acessibilidade e Tecnologia",
+              "carga": "72h"
+            },
+            {
+              "nome": "Espaços Educativos Formais e Não Formais",
+              "carga": "72h"
+            },
+            {
+              "nome": "Metodologias Ativas",
+              "carga": "88h"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

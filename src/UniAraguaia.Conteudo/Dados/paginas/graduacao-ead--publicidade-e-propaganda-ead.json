@@ -1,0 +1,229 @@
+{
+  "endereco": "graduacao-ead/publicidade-e-propaganda-ead",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/graduacao-ead/publicidade-e-propaganda-ead.php",
+  "area": "Graduação EaD",
+  "titulo": "Publicidade e Propaganda",
+  "tipo": "curso",
+  "ficha": [
+    {
+      "rotulo": "Duração",
+      "valor": "4 anos – 8 semestres"
+    },
+    {
+      "rotulo": "Modalidade",
+      "valor": "a Distância"
+    },
+    {
+      "rotulo": "Titulação",
+      "valor": "bacharel"
+    }
+  ],
+  "acoes": [
+    {
+      "texto": "Inscrever-se",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-ead.php?codevento=361"
+    },
+    {
+      "texto": "Falar com Consultor",
+      "endereco": "https://api.whatsapp.com/send/?phone=62991308095&text=Ol%C3%A1%21+Quero+ser+aluno+da+UniAraguaia..+&type=phone_number&app_absent=0"
+    }
+  ],
+  "blocos": [
+    {
+      "tipo": "texto",
+      "html": "O curso de <strong>Publicidade e Propaganda da UniAraguaia</strong> está estruturado para formar um publicitário crítico, ético capaz de atuar em diferentes frentes da Publicidade e Propaganda de modo empreendedor e criativo. Desta forma, preparamos um profissional com habilidades e competências exigidas pelo mundo do trabalho e com capacidade para encontrar novos nichos de negócios, com criatividade para enxergar possibilidades e alternativas, sempre pautado pela reflexão sobre o espaço social e de ação, com base na ética e no exercício da cidadania."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "CORPO DOCENTE"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong> KARLLA KELLEM DE LIMA - Coordenação de Curso</strong><br> <a href=\"http://lattes.cnpq.br/2423960755457058\">http://lattes.cnpq.br/2423960755457058</a><br><br> <strong> ELAINE NICOLODI</strong><br> <a href=\"http://lattes.cnpq.br/0728006090054892\">http://lattes.cnpq.br/0728006090054892</a><br><br> <strong> RONALDO ROSA DOS SANTOS JÚNIOR</strong><br> <a href=\"http://lattes.cnpq.br/8173233337603205\">http://lattes.cnpq.br/8173233337603205</a><br><br> <strong> TATIANA CARILLY OLIVEIRA ANDRADE </strong><br> <a href=\"http://lattes.cnpq.br/8061426064578939\">http://lattes.cnpq.br/8061426064578939</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Matriz curricular"
+    },
+    {
+      "tipo": "matriz",
+      "grupos": [
+        {
+          "titulo": "",
+          "disciplinas": [
+            {
+              "nome": "Agência Experimental e Administração Publicitária",
+              "carga": ""
+            },
+            {
+              "nome": "Antropologia e Cultura Brasileira",
+              "carga": ""
+            },
+            {
+              "nome": "Assessoria de Comunicação",
+              "carga": ""
+            },
+            {
+              "nome": "Atendimento",
+              "carga": ""
+            },
+            {
+              "nome": "Cidadania e Direitos Humanos",
+              "carga": ""
+            },
+            {
+              "nome": "Comportamento do Consumidor, Pesquisa de Opinião e Mercado",
+              "carga": ""
+            },
+            {
+              "nome": "Comunicação e Cibercultura",
+              "carga": ""
+            },
+            {
+              "nome": "Comunicação Visual e Produção Gráfica",
+              "carga": ""
+            },
+            {
+              "nome": "Comunicação, Meio Ambiente e Desenvolvimento Sustentável",
+              "carga": ""
+            },
+            {
+              "nome": "Criação Publicitária",
+              "carga": ""
+            },
+            {
+              "nome": "Direção de Arte",
+              "carga": ""
+            },
+            {
+              "nome": "Economia",
+              "carga": ""
+            },
+            {
+              "nome": "Empreendedorismo e Marketing",
+              "carga": ""
+            },
+            {
+              "nome": "Espanhol Instrumental",
+              "carga": ""
+            },
+            {
+              "nome": "Estágio Supervisionado",
+              "carga": ""
+            },
+            {
+              "nome": "Ética e Direito da Comunicação",
+              "carga": ""
+            },
+            {
+              "nome": "Filosofia",
+              "carga": ""
+            },
+            {
+              "nome": "Fotografia",
+              "carga": ""
+            },
+            {
+              "nome": "Gestão de Marca (branding)",
+              "carga": ""
+            },
+            {
+              "nome": "História Contemporãnea",
+              "carga": ""
+            },
+            {
+              "nome": "Inglês Instrumental",
+              "carga": ""
+            },
+            {
+              "nome": "Leitura Crítica da Comunicação",
+              "carga": ""
+            },
+            {
+              "nome": "Língua Portuguesa I",
+              "carga": ""
+            },
+            {
+              "nome": "Língua Portuguesa II",
+              "carga": ""
+            },
+            {
+              "nome": "Mídia",
+              "carga": ""
+            },
+            {
+              "nome": "Optativa",
+              "carga": ""
+            },
+            {
+              "nome": "Planejamento de Campanha",
+              "carga": ""
+            },
+            {
+              "nome": "Planejamento e Gestão da Comunicação Integrada",
+              "carga": ""
+            },
+            {
+              "nome": "Política",
+              "carga": ""
+            },
+            {
+              "nome": "Produção Audiovisual",
+              "carga": ""
+            },
+            {
+              "nome": "Produção Publicitária para Rádio",
+              "carga": ""
+            },
+            {
+              "nome": "Produção Publicitária para Tv e Cinema",
+              "carga": ""
+            },
+            {
+              "nome": "Produção Publicitária para Web",
+              "carga": ""
+            },
+            {
+              "nome": "Produção Radiofônica",
+              "carga": ""
+            },
+            {
+              "nome": "Projeto de Pesquisa",
+              "carga": ""
+            },
+            {
+              "nome": "Psicologia da Comunicação",
+              "carga": ""
+            },
+            {
+              "nome": "Redação Publicitária (impresso e Eletrônica)",
+              "carga": ""
+            },
+            {
+              "nome": "Sociologia",
+              "carga": ""
+            },
+            {
+              "nome": "Teoria da Comunicação",
+              "carga": ""
+            },
+            {
+              "nome": "Teoria da Imagem",
+              "carga": ""
+            },
+            {
+              "nome": "Teoria e Métodos de Pesquisa em Comunicação",
+              "carga": ""
+            },
+            {
+              "nome": "Trabalho de Conclusão de Curso",
+              "carga": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

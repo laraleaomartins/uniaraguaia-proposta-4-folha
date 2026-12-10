@@ -1,0 +1,312 @@
+{
+  "endereco": "graduacao-semi-presencial/pedagogia-semi",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/graduacao-semi-presencial/pedagogia-semi.php",
+  "area": "Graduação semipresencial",
+  "titulo": "Pedagogia",
+  "tipo": "curso",
+  "ficha": [
+    {
+      "rotulo": "Polos",
+      "valor": "Unidade Bueno e Arapiraca-AL"
+    },
+    {
+      "rotulo": "Titulação",
+      "valor": "licenciatura"
+    },
+    {
+      "rotulo": "Duração",
+      "valor": "4 anos - 8 semestres"
+    },
+    {
+      "rotulo": "Modalidade",
+      "valor": "Semipresencial"
+    },
+    {
+      "rotulo": "Turno",
+      "valor": "matutino (8h às 12h) e noturno (18h30h às 22h)"
+    }
+  ],
+  "acoes": [
+    {
+      "texto": "Inscrever-se",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-semipresencial.php?codevento=395"
+    },
+    {
+      "texto": "Falar com Consultor",
+      "endereco": "https://api.whatsapp.com/send/?phone=62991308095&text=Ol%C3%A1%21+Quero+ser+aluno+da+UniAraguaia..+&type=phone_number&app_absent=0"
+    }
+  ],
+  "blocos": [
+    {
+      "tipo": "texto",
+      "html": "<strong>UNIDADE BUENO</strong> <br> <a href=\"https://www.faculdadearaguaia.edu.br/vestibular-presencial/inscrever-presencial.php?codevento=290\"> MATUTINO</a><br> <a href=\"https://www.faculdadearaguaia.edu.br/vestibular-presencial/inscrever-presencial.php?codevento=331\"> NOTURNO</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Licenciatura"
+    },
+    {
+      "tipo": "texto",
+      "html": "O curso tem como objetivo formar um profissional que entenda os novos parâmetros da cultura e compreenda a dinâmica da realidade. o intuito é formar um aluno capaz de identificar os processos pedagógicos que ocorrem nas instituições escolares e também fora delas, como nos movimentos sociais. Além disso, buscar formar pessoas que assumam o compromisso de transformar a educação e as condições sociais sobre as quais ela se dá, contribuindo para a transformação da sociedade."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Renovação de Reconhecimento pela Portaria SERES nº 1092 - DOU 24/12/2015."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "CORPO DOCENTE"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong> ÉRICA SANDOVAL GARCÊZ - Coordenação de Curso</strong><br> <a href=\"https://lattes.cnpq.br/4844949689984017\">https://lattes.cnpq.br/4844949689984017</a><br><br> <strong> ELAINE NICOLODI</strong><br> <a href=\"https://lattes.cnpq.br/0728006090054892\">https://lattes.cnpq.br/0728006090054892</a><br><br> <strong> SANDRA MARIA DE OLIVEIRA</strong><br> <a href=\"http://lattes.cnpq.br/5393659202171494\">http://lattes.cnpq.br/5393659202171494</a><br><br> <strong> LORENA BORGES</strong><br> <a href=\"http://lattes.cnpq.br/0147640501096692\">http://lattes.cnpq.br/0147640501096692</a><br><br> <strong> TATIANA CARILLY OLIVEIRA ANDRADE</strong><br> <a href=\"http://lattes.cnpq.br/8061426064578939\">http://lattes.cnpq.br/8061426064578939</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Matriz curricular"
+    },
+    {
+      "tipo": "matriz",
+      "grupos": [
+        {
+          "titulo": "",
+          "disciplinas": [
+            {
+              "nome": "Administração e Gestão Escolar",
+              "carga": "72h, EaD"
+            },
+            {
+              "nome": "Antropologia e Cultura Brasileira",
+              "carga": "36h, EaD"
+            },
+            {
+              "nome": "Atividades Complementares",
+              "carga": "40h"
+            },
+            {
+              "nome": "Atividades Complementares",
+              "carga": "40h"
+            },
+            {
+              "nome": "Atividades Complementares",
+              "carga": "40h"
+            },
+            {
+              "nome": "Atividades Complementares",
+              "carga": "40h"
+            },
+            {
+              "nome": "Atividades Complementares",
+              "carga": "40h"
+            },
+            {
+              "nome": "Avaliação na Educação Básica",
+              "carga": "72h"
+            },
+            {
+              "nome": "Currículo e Culturas",
+              "carga": "72h, EaD"
+            },
+            {
+              "nome": "Didática Fundamental",
+              "carga": "72h"
+            },
+            {
+              "nome": "Educação a Distância: Organização e Gestão",
+              "carga": "72h, EaD"
+            },
+            {
+              "nome": "Educação Ambiental",
+              "carga": "36h, EaD"
+            },
+            {
+              "nome": "Educação e Trabalho",
+              "carga": "36h, EaD"
+            },
+            {
+              "nome": "Educação em Direitos Humanos",
+              "carga": "36h, EaD"
+            },
+            {
+              "nome": "Educação, Diversidade e Inclusão I",
+              "carga": "36h, EaD"
+            },
+            {
+              "nome": "Educação, Diversidade e Inclusão",
+              "carga": "72h"
+            },
+            {
+              "nome": "Estágio Supervisionado em Educação Infantil",
+              "carga": "100h"
+            },
+            {
+              "nome": "Estágio Supervisionado na Educação de Jovens e Adultos",
+              "carga": "100h"
+            },
+            {
+              "nome": "Estágio Supervisionado no Ensino Fundamental",
+              "carga": "100h"
+            },
+            {
+              "nome": "Estágio Supervisionado no Ensino Fundamental",
+              "carga": "108h"
+            },
+            {
+              "nome": "Estatística Aplicada à Educação",
+              "carga": "72h"
+            },
+            {
+              "nome": "Ética na Prática Profissional",
+              "carga": "36h, EaD"
+            },
+            {
+              "nome": "Filosofia",
+              "carga": "72h"
+            },
+            {
+              "nome": "Fundamentos da Alfabetização e Letramento",
+              "carga": "72h"
+            },
+            {
+              "nome": "Fundamentos da Arte-Educação",
+              "carga": "72h, EaD"
+            },
+            {
+              "nome": "Fundamentos da Educação",
+              "carga": "72h"
+            },
+            {
+              "nome": "Fundamentos da Educação de Jovens e Adultos",
+              "carga": "72h"
+            },
+            {
+              "nome": "Fundamentos da Educação Infantil",
+              "carga": "72h"
+            },
+            {
+              "nome": "Fundamentos da Lingua Brasileira de Sinais – LIBRAS",
+              "carga": "72h"
+            },
+            {
+              "nome": "História da Educação Brasileira",
+              "carga": "72h, EaD"
+            },
+            {
+              "nome": "Lingua Portuguesa",
+              "carga": "72h, EaD"
+            },
+            {
+              "nome": "Lingua Portuguesa Aplicada",
+              "carga": "72h"
+            },
+            {
+              "nome": "Pesquisa e Prática em Educação de Jovens e Adultos",
+              "carga": "36h"
+            },
+            {
+              "nome": "Pesquisa e Prática em Educação Infantil",
+              "carga": "36h"
+            },
+            {
+              "nome": "Pesquisa e Prática no Ensino Fundamental",
+              "carga": "72h"
+            },
+            {
+              "nome": "Pesquisa Educacional",
+              "carga": "36h, EaD"
+            },
+            {
+              "nome": "Planejamento e Organização do Trabalho Pedagógico",
+              "carga": "72h"
+            },
+            {
+              "nome": "Políticas e Legislação da Educação Básica",
+              "carga": "72h, EaD"
+            },
+            {
+              "nome": "Projetos e Gestão em Espaços Não Escolares",
+              "carga": "72h"
+            },
+            {
+              "nome": "Psicologia",
+              "carga": "72h, EaD"
+            },
+            {
+              "nome": "Psicologia da Educação",
+              "carga": "72h"
+            },
+            {
+              "nome": "Sociologia",
+              "carga": "72h"
+            },
+            {
+              "nome": "Sociologia da Educação",
+              "carga": "72h, EaD"
+            },
+            {
+              "nome": "Tecnologias da Educação e da Comunicação",
+              "carga": "72h"
+            },
+            {
+              "nome": "Teoria, Metodos e Práticas do Ensino de Ciências da Natureza",
+              "carga": "72h"
+            },
+            {
+              "nome": "Teoria, Métodos e Práticas do Ensino de Geografia",
+              "carga": "72h"
+            },
+            {
+              "nome": "Teoria, Métodos e Práticas do Ensino de História",
+              "carga": "72h"
+            },
+            {
+              "nome": "Teoria, Métodos e Práticas do Ensino de Língua Portuguesa",
+              "carga": "72h"
+            },
+            {
+              "nome": "Teoria, Métodos e Práticas do Ensino de Matemática",
+              "carga": "72h"
+            },
+            {
+              "nome": "Trabalho de Conclusão de Curso I",
+              "carga": "36h, EaD"
+            },
+            {
+              "nome": "Trabalho de Conclusão de Curso",
+              "carga": "36h"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "POR QUE FAZER ESTE CURSO?"
+    },
+    {
+      "tipo": "texto",
+      "html": "No Curso de Pedagogia da UniAraguaia, o Trabalho de Conclusão do Curso será desenvolvido nas últimas fases da formação discente. Nos dois últimos períodos apresentarão disciplinas que tenham como objetivo a produção do projeto de pesquisa , levantamento bibliográfico e escrita do trabalho final."
+    },
+    {
+      "tipo": "texto",
+      "html": "Conhecimento atualizado das demandas educacionais"
+    },
+    {
+      "tipo": "texto",
+      "html": "Equipe docente com qualidade acadêmica (Mestres e Doutores) e do mundo do trabalho."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "ESTÁGIO SUPERVISIONADO"
+    },
+    {
+      "tipo": "texto",
+      "html": "Temos convênios com instituições públicas o que traz um diferencial no atendimento dos estudantes nesse processo. No contexto atual e com um mercado intelectual e profissional cada vez mais exigente de conhecimentos, habilidades e competências, a prática no estágio traz aos educandos uma oportunidade de realizar atividade de pesquisa e prática nos espaços escolares e não escolares fundamentais a formação."
+    }
+  ]
+}

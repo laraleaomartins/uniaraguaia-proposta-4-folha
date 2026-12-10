@@ -1,0 +1,94 @@
+@using UniAraguaia.Dominio.Paginas
+@* Uma página interna (Quem somos, um curso, a Ouvidoria...): o texto do site oficial, com o visual da proposta. *@
+<MolduraDoSite Partes="Pagina.Partes" Titulo="@Titulo" Raiz="@Conteudo.CaminhoAteARaiz" ClasseDoCorpo="pi" IdDoPrincipal="conteudo" EnderecoDoPrincipal="@EnderecoDoPrincipal">
+    <section class="@ClasseDoHeroi" data-observa>
+        <span class="leaf pi-folha" aria-hidden="true"></span>
+        <nav class="pi-trilha a vis" aria-label="@Textos.TrilhaRotulo">
+            <a href="./">@Textos.TrilhaInicio</a>
+            <span aria-hidden="true">›</span>
+            @if (Pagina.PaginaDaArea is not null)
+            {
+                <LinkDoSite Link="Pagina.PaginaDaArea" />
+            }
+            @if (Pagina.PaginaDaArea is null)
+            {
+                <span>@Conteudo.Area</span>
+            }
+        </nav>
+        <h1 class="a vis" style="--d:.12s">@Conteudo.Titulo</h1>
+        @if (Pagina.Arte is not null)
+        {
+            <video class="pi-arte a vis" style="--d:.2s" src="@Pagina.Arte.Video" muted playsinline autoplay preload="auto" aria-hidden="true" data-arte></video>
+        }
+        @if (Conteudo.Ficha.Count > 0)
+        {
+            <dl class="pi-ficha a vis" style="--d:.24s" aria-label="@Textos.PaginaInternaFicha">
+                @foreach (var item in Conteudo.Ficha)
+                {
+                    <div><dt>@item.Rotulo</dt><dd>@((MarkupString)item.Valor)</dd></div>
+                }
+            </dl>
+        }
+        @if (Conteudo.Acoes.Count > 0)
+        {
+            <div class="bts a vis" style="--d:.34s">
+                @foreach (var (acao, posicao) in Conteudo.Acoes.ComPosicao())
+                {
+                    <LinkDoSite Link="acao" Classe="@ClasseDaAcao(posicao)">@if (LinkDeWhatsApp.Eh(acao.Endereco))
+                        {
+                            <Icone Nome="whatsapp" />
+                        }@acao.Texto <Icone Nome="seta" /></LinkDoSite>
+                }
+            </div>
+        }
+    </section>
+    <article class="pi-corpo" data-observa>
+        @foreach (var bloco in Conteudo.Blocos)
+        {
+            <BlocoDaPagina Bloco="bloco" EnderecoOficial="@Conteudo.EnderecoOficial" />
+        }
+    </article>
+    @if (Pagina.Vizinhas.Count > 0)
+    {
+        <nav class="pi-vizinhas sec alt" aria-labelledby="vizinhas-tit" data-observa>
+            <p class="sobre-t a">@Conteudo.Area</p>
+            <h2 id="vizinhas-tit" class="a">@Textos.PaginaInternaVejaTambem</h2>
+            <ul>
+                @foreach (var vizinha in Pagina.Vizinhas)
+                {
+                    <li class="a"><LinkDoSite Link="vizinha">@vizinha.Texto <Icone Nome="seta" /></LinkDoSite></li>
+                }
+            </ul>
+        </nav>
+    }
+</MolduraDoSite>
+
+@code {
+    /// <summary>O primeiro botão do topo é o principal (laranja); os outros ficam com contorno verde, sobre o topo claro.</summary>
+    private static readonly string[] ClassesDasAcoes = ["bt bt-l", "bt bt-c"];
+
+    [Parameter, EditorRequired] public PaginaInternaViewModel Pagina { get; set; } = default!;
+
+    private PaginaDeConteudo Conteudo => Pagina.Conteudo;
+
+    /// <summary>Com o &lt;base&gt; na raiz, um "#conteudo" sozinho levaria à página inicial; por isso vai o endereço da própria página.</summary>
+    private string EnderecoDoPrincipal => $"{Conteudo.EnderecoDaPasta}#conteudo";
+
+    /// <summary>Com a arte do curso, o topo ganha duas colunas: o texto e a animação.</summary>
+    private string ClasseDoHeroi
+    {
+        get
+        {
+            if (Pagina.Arte is null)
+            {
+                return "pi-heroi";
+            }
+
+            return "pi-heroi com-arte";
+        }
+    }
+
+    private string Titulo => string.Format(Textos.PaginaInternaTitulo, Conteudo.Titulo);
+
+    private static string ClasseDaAcao(int posicao) => ClassesDasAcoes[Math.Min(posicao, ClassesDasAcoes.Length - 1)];
+}

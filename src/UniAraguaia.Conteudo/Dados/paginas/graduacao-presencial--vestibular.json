@@ -1,0 +1,429 @@
+{
+  "endereco": "graduacao-presencial/vestibular",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/graduacao-presencial/vestibular.php",
+  "area": "Graduação presencial",
+  "titulo": "Inscreva-se",
+  "tipo": "texto",
+  "ficha": [],
+  "acoes": [],
+  "blocos": [
+    {
+      "tipo": "lista",
+      "ordenada": true,
+      "itens": [
+        "Início",
+        "Vestibular"
+      ]
+    },
+    {
+      "tipo": "texto",
+      "html": "A Inscrição simplificada para o vestibular para ingresso no Centro Universitário Araguaia – UniAraguaia deverá ser feita através dos links abaixo ou diretamente nos Polos de Apoio Presencial ou Unidades Acadêmicas. No momento da inscrição online, o(a) interessado(a) deverá escolher o polo/unidade da interesse, a data e o horário para a realização da avaliação."
+    },
+    {
+      "tipo": "texto",
+      "html": "No dia e horário agendado, para a realização do vestibular, o(a) interessado(a) deverá estar munido de documento de identificação com foto, caneta esferográfica azul ou preta e comprovante de inscrição."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Escolha uma modalidade:"
+    },
+    {
+      "tipo": "texto",
+      "html": "Graduação Presencial"
+    },
+    {
+      "tipo": "texto",
+      "html": "Administração"
+    },
+    {
+      "tipo": "texto",
+      "html": "INDIQUE A UNIDADE DE SUA PREFERÊNCIA"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Unidade Bueno"
+    },
+    {
+      "tipo": "texto",
+      "html": "<a href=\"https://www.faculdadearaguaia.edu.br/vestibular-presencial/inscrever-presencial.php?codevento=274\">Matutino</a><br> <a href=\"https://www.faculdadearaguaia.edu.br/vestibular-presencial/inscrever-presencial.php?codevento=317\">Noturno</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Unidade Centro"
+    },
+    {
+      "tipo": "texto",
+      "html": "<a href=\"https://www.faculdadearaguaia.edu.br/vestibular-presencial/inscrever-presencial.php?codevento=374\">Matutino</a><br> <a href=\"https://www.faculdadearaguaia.edu.br/vestibular-presencial/inscrever-presencial.php?codevento=375\">Noturno</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Arquitetura e Urbanismo"
+    },
+    {
+      "tipo": "texto",
+      "html": "INDIQUE A UNIDADE DE SUA PREFERÊNCIA"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Unidade Bueno"
+    },
+    {
+      "tipo": "texto",
+      "html": "<a href=\"https://www.faculdadearaguaia.edu.br/vestibular-presencial/inscrever-presencial.php?codevento=276\">Matutino</a><br> <a href=\"https://www.faculdadearaguaia.edu.br/vestibular-presencial/inscrever-presencial.php?codevento=319\">Noturno</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Ciências Biológicas"
+    },
+    {
+      "tipo": "texto",
+      "html": "INDIQUE A UNIDADE DE SUA PREFERÊNCIA"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Unidade Bueno"
+    },
+    {
+      "tipo": "texto",
+      "html": "<a href=\"https://www.faculdadearaguaia.edu.br/vestibular-presencial/inscrever-presencial.php?codevento=336\">Matutino</a><br> <a href=\"https://www.faculdadearaguaia.edu.br/vestibular-presencial/inscrever-presencial.php?codevento=294\">Noturno</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Ciências Contábeis"
+    },
+    {
+      "tipo": "texto",
+      "html": "INDIQUE A UNIDADE DE SUA PREFERÊNCIA"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Unidade Bueno"
+    },
+    {
+      "tipo": "texto",
+      "html": "<a href=\"https://www.faculdadearaguaia.edu.br/vestibular-presencial/inscrever-presencial.php?codevento=292\">Matutino</a><br> <a href=\"https://www.faculdadearaguaia.edu.br/vestibular-presencial/inscrever-presencial.php?codevento=320\">Noturno</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Unidade Centro"
+    },
+    {
+      "tipo": "texto",
+      "html": "<a href=\"https://www.faculdadearaguaia.edu.br/vestibular-presencial/inscrever-presencial.php?codevento=376\">Matutino</a><br> <a href=\"https://www.faculdadearaguaia.edu.br/vestibular-presencial/inscrever-presencial.php?codevento=377\">Noturno</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Design de Moda - Tecnólogo"
+    },
+    {
+      "tipo": "texto",
+      "html": "INDIQUE A UNIDADE DE SUA PREFERÊNCIA"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Unidades Bueno"
+    },
+    {
+      "tipo": "texto",
+      "html": "<a href=\"https://www.faculdadearaguaia.edu.br/vestibular-presencial/inscrever-presencial.php?codevento=301\">Matutino</a><br> <a href=\"https://www.faculdadearaguaia.edu.br/vestibular-presencial/inscrever-presencial.php?codevento=323\">Noturno</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Direito"
+    },
+    {
+      "tipo": "texto",
+      "html": "INDIQUE A UNIDADE DE SUA PREFERÊNCIA"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Unidade Bueno"
+    },
+    {
+      "tipo": "texto",
+      "html": "<a href=\"https://www.faculdadearaguaia.edu.br/vestibular-presencial/inscrever-presencial.php?codevento=289\">Matutino</a><br> <a href=\"https://www.faculdadearaguaia.edu.br/vestibular-presencial/inscrever-presencial.php?codevento=324\">Noturno</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Unidade Centro"
+    },
+    {
+      "tipo": "texto",
+      "html": "<a href=\"https://www.faculdadearaguaia.edu.br/vestibular-presencial/inscrever-presencial.php?codevento=378\">Matutino</a><br> <a href=\"https://www.faculdadearaguaia.edu.br/vestibular-presencial/inscrever-presencial.php?codevento=379\">Noturno</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Educação Física (Bacharelado)"
+    },
+    {
+      "tipo": "texto",
+      "html": "INDIQUE A UNIDADE DE SUA PREFERÊNCIA"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Unidades Bueno"
+    },
+    {
+      "tipo": "texto",
+      "html": "<a href=\"https://www.faculdadearaguaia.edu.br/vestibular-presencial/inscrever-presencial.php?codevento=279\">Matutino</a><br> <a href=\"https://www.faculdadearaguaia.edu.br/vestibular-presencial/inscrever-presencial.php?codevento=325\">Noturno</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Educação Física (Licenciatura)"
+    },
+    {
+      "tipo": "texto",
+      "html": "INDIQUE A UNIDADE DE SUA PREFERÊNCIA"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Unidades Bueno"
+    },
+    {
+      "tipo": "texto",
+      "html": "<a href=\"https://www.faculdadearaguaia.edu.br/vestibular-presencial/inscrever-presencial.php?codevento=338\">Matutino</a><br> <a href=\"https://www.faculdadearaguaia.edu.br/vestibular-presencial/inscrever-presencial.php?codevento=280\">Noturno</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Engenharia Agronômica"
+    },
+    {
+      "tipo": "texto",
+      "html": "INDIQUE A UNIDADE DE SUA PREFERÊNCIA"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Unidade Bueno"
+    },
+    {
+      "tipo": "texto",
+      "html": "<a href=\"https://www.faculdadearaguaia.edu.br/vestibular-presencial/inscrever-presencial.php?codevento=281\">Matutino</a><br> <a href=\"https://www.faculdadearaguaia.edu.br/vestibular-presencial/inscrever-presencial.php?codevento=327\">Noturno</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Engenharia Ambiental e Sanitária"
+    },
+    {
+      "tipo": "texto",
+      "html": "INDIQUE A UNIDADE DE SUA PREFERÊNCIA"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Unidade Bueno"
+    },
+    {
+      "tipo": "texto",
+      "html": "<a href=\"https://www.faculdadearaguaia.edu.br/vestibular-presencial/inscrever-presencial.php?codevento=282\">Matutino</a><br> <a href=\"https://www.faculdadearaguaia.edu.br/vestibular-presencial/inscrever-presencial.php?codevento=314\">Noturno</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Engenharia Civil"
+    },
+    {
+      "tipo": "texto",
+      "html": "INDIQUE A UNIDADE DE SUA PREFERÊNCIA"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Unidade Bueno"
+    },
+    {
+      "tipo": "texto",
+      "html": "<a href=\"https://www.faculdadearaguaia.edu.br/vestibular-presencial/inscrever-presencial.php?codevento=309\">Matutino</a><br> <a href=\"https://www.faculdadearaguaia.edu.br/vestibular-presencial/inscrever-presencial.php?codevento=273\">Noturno</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Estética e Cosmética - Tecnólogo"
+    },
+    {
+      "tipo": "texto",
+      "html": "INDIQUE A UNIDADE DE SUA PREFERÊNCIA"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Unidade Bueno"
+    },
+    {
+      "tipo": "texto",
+      "html": "<a href=\"https://www.faculdadearaguaia.edu.br/vestibular-presencial/inscrever-presencial.php?codevento=359\">Matutino</a><br> <a href=\"https://www.faculdadearaguaia.edu.br/vestibular-presencial/inscrever-presencial.php?codevento=360\">Noturno</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Fisioterapia"
+    },
+    {
+      "tipo": "texto",
+      "html": "INDIQUE A UNIDADE DE SUA PREFERÊNCIA"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Unidade Bueno"
+    },
+    {
+      "tipo": "texto",
+      "html": "<a href=\"https://www.faculdadearaguaia.edu.br/vestibular-presencial/inscrever-presencial.php?codevento=372\">Matutino</a><br> <a href=\"https://www.faculdadearaguaia.edu.br/vestibular-presencial/inscrever-presencial.php?codevento=373\">Noturno</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Gastronomia - Tecnólogo"
+    },
+    {
+      "tipo": "texto",
+      "html": "INDIQUE A UNIDADE DE SUA PREFERÊNCIA"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Unidade Bueno"
+    },
+    {
+      "tipo": "texto",
+      "html": "<a href=\"https://www.faculdadearaguaia.edu.br/vestibular-presencial/inscrever-presencial.php?codevento=300\">Matutino</a><br> <a href=\"https://www.faculdadearaguaia.edu.br/vestibular-presencial/inscrever-presencial.php?codevento=328\">Noturno</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Gestão Comercial - Tecnólogo"
+    },
+    {
+      "tipo": "texto",
+      "html": "INDIQUE A UNIDADE DE SUA PREFERÊNCIA"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Centro"
+    },
+    {
+      "tipo": "texto",
+      "html": "<a href=\"https://www.faculdadearaguaia.edu.br/vestibular-presencial/inscrever-presencial.php?codevento=287\">Matutino</a><br> <a href=\"https://www.faculdadearaguaia.edu.br/vestibular-presencial/inscrever-presencial.php?codevento=329\">Noturno</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Jornalismo"
+    },
+    {
+      "tipo": "texto",
+      "html": "INDIQUE A UNIDADE DE SUA PREFERÊNCIA"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Unidade Bueno"
+    },
+    {
+      "tipo": "texto",
+      "html": "<a href=\"https://www.faculdadearaguaia.edu.br/vestibular-presencial/inscrever-presencial.php?codevento=283\">Matutino</a><br> <a href=\"https://www.faculdadearaguaia.edu.br/vestibular-presencial/inscrever-presencial.php?codevento=330\">Noturno</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Nutrição"
+    },
+    {
+      "tipo": "texto",
+      "html": "INDIQUE A UNIDADE DE SUA PREFERÊNCIA"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Unidade Bueno"
+    },
+    {
+      "tipo": "texto",
+      "html": "<a href=\"https://www.faculdadearaguaia.edu.br/vestibular-presencial/inscrever-presencial.php?codevento=348\">Matutino</a><br> <a href=\"https://www.faculdadearaguaia.edu.br/vestibular-presencial/inscrever-presencial.php?codevento=349\">Noturno</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Pedagogia"
+    },
+    {
+      "tipo": "texto",
+      "html": "INDIQUE A UNIDADE DE SUA PREFERÊNCIA"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Unidade Bueno"
+    },
+    {
+      "tipo": "texto",
+      "html": "<a href=\"https://www.faculdadearaguaia.edu.br/vestibular-presencial/inscrever-presencial.php?codevento=290\">Matutino</a><br> <a href=\"https://www.faculdadearaguaia.edu.br/vestibular-presencial/inscrever-presencial.php?codevento=331\">Noturno</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Unidade Centro"
+    },
+    {
+      "tipo": "texto",
+      "html": "<a href=\"https://www.faculdadearaguaia.edu.br/vestibular-presencial/inscrever-presencial.php?codevento=380\">Matutino</a><br> <a href=\"https://www.faculdadearaguaia.edu.br/vestibular-presencial/inscrever-presencial.php?codevento=381\">Noturno</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Publicidade e Propaganda"
+    },
+    {
+      "tipo": "texto",
+      "html": "INDIQUE A UNIDADE DE SUA PREFERÊNCIA"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Unidade Bueno"
+    },
+    {
+      "tipo": "texto",
+      "html": "<a href=\"https://www.faculdadearaguaia.edu.br/vestibular-presencial/inscrever-presencial.php?codevento=285\">Matutino</a><br> <a href=\"https://www.faculdadearaguaia.edu.br/vestibular-presencial/inscrever-presencial.php?codevento=333\">Noturno</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Segurança no Trabalho - Tecnólogo"
+    },
+    {
+      "tipo": "texto",
+      "html": "INDIQUE A UNIDADE DE SUA PREFERÊNCIA"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Unidade Centro"
+    },
+    {
+      "tipo": "texto",
+      "html": "<a href=\"https://www.faculdadearaguaia.edu.br/vestibular-presencial/inscrever-presencial.php?codevento=344\">Matutino</a><br> <a href=\"https://www.faculdadearaguaia.edu.br/vestibular-presencial/inscrever-presencial.php?codevento=345\">Noturno</a>"
+    },
+    {
+      "tipo": "texto",
+      "html": "Graduação EaD "
+    },
+    {
+      "tipo": "texto",
+      "html": "<a href=\"https://www.faculdadearaguaia.edu.br/vestibular-ead/inscrever-ead.php?codevento=270\">Administração - EaD</a> <br> <a href=\"https://www.faculdadearaguaia.edu.br/vestibular-ead/inscrever-ead.php?codevento=371\">Agroecologia Tecnólogo - EaD</a> <br> <a href=\"https://www.faculdadearaguaia.edu.br/vestibular-ead/inscrever-ead.php?codevento=346\">Ciências Biológicas - EaD</a> <br> <a href=\"https://www.faculdadearaguaia.edu.br/vestibular-ead/inscrever-ead.php?codevento=365\">Ciências Contábeis - EaD</a> <br> <a href=\"https://www.faculdadearaguaia.edu.br/vestibular-ead/inscrever-ead.php?codevento=366\">Educação Física - Bacharelado - EaD</a> <br> <a href=\"https://www.faculdadearaguaia.edu.br/vestibular-ead/inscrever-ead.php?codevento=382\">Educação Física - Licenciatura - EaD</a> <br> <a href=\"https://www.faculdadearaguaia.edu.br/vestibular-ead/inscrever-ead.php?codevento=367\">Engenharia Ambiental e Sanitária - EaD</a> <br> <a href=\"https://www.faculdadearaguaia.edu.br/vestibular-ead/inscrever-ead.php?codevento=347\">Geografia - EaD</a> <br> <a href=\"https://www.faculdadearaguaia.edu.br/vestibular-ead/inscrever-ead.php?codevento=368\">Gestão Ambiental - Tecnólogo - EaD</a> <br> <a href=\"https://www.faculdadearaguaia.edu.br/vestibular-ead/inscrever-ead.php?codevento=383\">Gestão Comercial - Tecnólogo - EaD</a> <br> <a href=\"https://www.faculdadearaguaia.edu.br/vestibular-ead/inscrever-ead.php?codevento=362\">Gestão de Agronegócio - Tecnólogo - EaD</a> <br> <a href=\"https://www.faculdadearaguaia.edu.br/vestibular-ead/inscrever-ead.php?codevento=358\">Gestão de Recursos Humanos - Tecnólogo - EaD</a> <br> <a href=\"https://www.faculdadearaguaia.edu.br/vestibular-ead/inscrever-ead.php?codevento=369\">Gestão Financeira - Tecnólogo - EaD</a> <br> <a href=\"https://www.faculdadearaguaia.edu.br/vestibular-ead/inscrever-ead.php?codevento=353\">Gestão Pública - Tecnólogo - EaD</a> <br> <a href=\"https://www.faculdadearaguaia.edu.br/vestibular-ead/inscrever-ead.php?codevento=341\">História - EaD</a> <br> <a href=\"https://www.faculdadearaguaia.edu.br/vestibular-ead/inscrever-ead.php?codevento=350\">Jornalismo - EaD</a> <br> <a href=\"https://www.faculdadearaguaia.edu.br/vestibular-ead/inscrever-ead.php?codevento=351\">Letras - EaD</a> <br> <a href=\"https://www.faculdadearaguaia.edu.br/vestibular-ead/inscrever-ead.php?codevento=364\">Letras - Espanhol - EaD</a> <br> <a href=\"https://www.faculdadearaguaia.edu.br/vestibular-ead/inscrever-ead.php?codevento=363\">Letras - Inglês - EaD</a> <br> <a href=\"https://www.faculdadearaguaia.edu.br/vestibular-ead/inscrever-ead.php?codevento=370\">Marketing - Tecnológico - EaD</a> <br> <a href=\"https://www.faculdadearaguaia.edu.br/vestibular-ead/inscrever-ead.php?codevento=271\">Pedagogia - EaD</a> <br> <a href=\"https://www.faculdadearaguaia.edu.br/vestibular-ead/inscrever-ead.php?codevento=361\">Publicidade e Propaganda - EaD</a> <br> <a href=\"https://www.faculdadearaguaia.edu.br/vestibular-ead/inscrever-ead.php?codevento=352\">Teologia - EaD</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Dúvidas:"
+    },
+    {
+      "tipo": "texto",
+      "html": "<a href=\"mailto:atendimento@uniaraguaia.edu.br\">atendimento@uniaraguaia.edu.br</a> <br> <a href=\"mailto:vestibulares@uniaraguaia.edu.br\">vestibulares@uniaraguaia.edu.br</a>"
+    }
+  ]
+}

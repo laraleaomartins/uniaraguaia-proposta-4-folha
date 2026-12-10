@@ -1,0 +1,277 @@
+{
+  "endereco": "cursostecnicos/tecnico_enfermagem",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/cursostecnicos/tecnico_enfermagem.php",
+  "area": "Cursos técnicos",
+  "titulo": "Enfermagem",
+  "tipo": "curso",
+  "ficha": [
+    {
+      "rotulo": "Duração",
+      "valor": "1,5 ano, 3 módulos semestrais (1.800 horas, sendo 600 horas de estágio supervisionado)"
+    },
+    {
+      "rotulo": "Local",
+      "valor": "Presencial, na Unidade Bueno (Av. T-10, nº 1.047, Setor Bueno, Goiânia)"
+    },
+    {
+      "rotulo": "Requisito",
+      "valor": "Estar cursando ou ter concluído o Ensino Médio"
+    },
+    {
+      "rotulo": "Autorização",
+      "valor": "Portaria SETEC/MEC Nº 51, de 29 de dezembro de 2025"
+    },
+    {
+      "rotulo": "Coordenação",
+      "valor": "Jéssica da Silva Campos (<a href=\"mailto:enfermagem@uniaraguaia.edu.br\">enfermagem@uniaraguaia.edu.br</a>)"
+    }
+  ],
+  "acoes": [],
+  "blocos": [
+    {
+      "tipo": "imagem",
+      "src": "https://www.uniaraguaia.edu.br/cursostecnicos/assets/img/gallery/Enfermagem.jpg",
+      "alt": ""
+    },
+    {
+      "tipo": "texto",
+      "html": "Curso para quem quer trabalhar na assistência direta ao paciente, em hospitais, clínicas, Unidades Básicas de Saúde e serviços de urgência. São 600 horas de estágio supervisionado e, ao final do segundo módulo, o aluno já recebe a certificação de Auxiliar de Enfermagem.<br><br> <strong>Para quem é:</strong> Quem quer entrar na área da saúde e trabalhar em hospitais e clínicas, e estudantes que pretendem seguir depois para a graduação em Enfermagem."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Professores"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Jéssica da Silva Campos (coordenação)"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Caroline Christine Pincela da Costa"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Cristina Galdino de Alencar"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Débora Juliana dos Santos"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Fabiana Divina Mendanha de Mattos"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Iel Marciano de Moraes Filho"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Juliana Vila Verde Ribeiro"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Paulo Henrique Asfora"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Raphael Silva da Cruz"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Tauana de Souza Amaral"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Porque fazer este curso"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Formação técnica alinhada ao Catálogo Nacional de Cursos Técnicos do MEC."
+    },
+    {
+      "tipo": "texto",
+      "html": "• 600 horas de estágio supervisionado em ambientes reais de saúde."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Certificação intermediária de Auxiliar de Enfermagem ao final do segundo módulo."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Aulas práticas em laboratório com materiais e equipamentos de assistência."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Conclusão em 1 ano e meio. Possibilidade de cursar junto com o Ensino Médio."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Onde o aluno pode trabalhar"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Hospitais."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Clínicas."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Unidades Básicas de Saúde"
+    },
+    {
+      "tipo": "texto",
+      "html": "• Serviços de urgência e emergência."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Unidades de Terapia Intensiva."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Instituições de longa permanência."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Atendimento domiciliar."
+    },
+    {
+      "tipo": "texto",
+      "html": "• Empresas e escolas."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 4,
+      "texto": "Módulos e disciplinas"
+    },
+    {
+      "tipo": "matriz",
+      "grupos": [
+        {
+          "titulo": "Módulo I: Fundamentos e Promoção da Saúde (370h)",
+          "disciplinas": [
+            {
+              "nome": "História da Enfermagem: História e Processos de Trabalho da Enfermagem",
+              "carga": "20h"
+            },
+            {
+              "nome": "Anatomia e Fisiologia Humanas",
+              "carga": "60h, EaD"
+            },
+            {
+              "nome": "Microbiologia e Parasitologia",
+              "carga": "40h"
+            },
+            {
+              "nome": "Políticas Públicas de Saúde e SUS",
+              "carga": "40h"
+            },
+            {
+              "nome": "Biossegurança e Controle de Infecção",
+              "carga": "40h, EaD"
+            },
+            {
+              "nome": "Farmacologia Aplicada à Enfermagem I",
+              "carga": "80h"
+            },
+            {
+              "nome": "Psicologia e Ética Profissional",
+              "carga": "30h, EaD"
+            },
+            {
+              "nome": "Português Instrumental",
+              "carga": "30h, EaD"
+            },
+            {
+              "nome": "Nutrição e Dietética",
+              "carga": "30h, EaD"
+            }
+          ]
+        },
+        {
+          "titulo": "Módulo II: Assistência Clínica, Farmacologia, Saúde Coletiva e Populações Específicas (480h + 400h de estágio",
+          "disciplinas": [
+            {
+              "nome": "Fundamentos do Cuidado de Enfermagem",
+              "carga": "100h"
+            },
+            {
+              "nome": "Atuação em Clínica Médica",
+              "carga": "80h"
+            },
+            {
+              "nome": "Atuação em Clínica Cirúrgica",
+              "carga": "80h"
+            },
+            {
+              "nome": "Farmacologia Aplicada à Enfermagem II",
+              "carga": "40h"
+            },
+            {
+              "nome": "Epidemiologia e Vigilância em Saúde",
+              "carga": "40h"
+            },
+            {
+              "nome": "Assistência à Saúde da Criança e do Adolescente",
+              "carga": "60h"
+            },
+            {
+              "nome": "Assistência em Saúde Mental e do Idoso",
+              "carga": "80h"
+            },
+            {
+              "nome": "Estágio Supervisionado",
+              "carga": "400h"
+            }
+          ]
+        },
+        {
+          "titulo": "Módulo III: Assistência Especializada, Tecnologias, Cuidados Críticos e Gestão (350h + 200h de estágio)",
+          "disciplinas": [
+            {
+              "nome": "Atendimento em Urgência e Emergência",
+              "carga": "60h"
+            },
+            {
+              "nome": "Atendimento Domiciliar",
+              "carga": "60h"
+            },
+            {
+              "nome": "Atuação em Centro Cirúrgico e CME",
+              "carga": "40h"
+            },
+            {
+              "nome": "Informática em Saúde e Inteligência Artificial",
+              "carga": "40h, EaD"
+            },
+            {
+              "nome": "Atenção ao Paciente Grave",
+              "carga": "60h"
+            },
+            {
+              "nome": "Gestão do Serviço de Enfermagem",
+              "carga": "30h"
+            },
+            {
+              "nome": "Atuação em Unidade de Terapia Intensiva (UTI)",
+              "carga": "60h"
+            },
+            {
+              "nome": "Estágio Supervisionado",
+              "carga": "200h"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "html": "Ao concluir os Módulos I e II (1.250 horas), o aluno recebe a certificação intermediária de Auxiliar de Enfermagem."
+    }
+  ]
+}

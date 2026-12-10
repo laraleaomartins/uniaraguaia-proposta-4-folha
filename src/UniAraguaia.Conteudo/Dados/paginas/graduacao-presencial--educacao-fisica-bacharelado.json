@@ -1,0 +1,295 @@
+{
+  "endereco": "graduacao-presencial/educacao-fisica-bacharelado",
+  "enderecoOficial": "https://www.uniaraguaia.edu.br/graduacao-presencial/educacao-fisica-bacharelado.php",
+  "area": "Graduação presencial",
+  "titulo": "Educação Física",
+  "tipo": "curso",
+  "ficha": [
+    {
+      "rotulo": "Portaria de Autorização",
+      "valor": "MEC nº 536 de 25/08/2014 – DOU 26/08/2015."
+    },
+    {
+      "rotulo": "E-mail",
+      "valor": "<a href=\"mailto:coordedufisica@uniaraguaia.edu.br\">coordedufisica@uniaraguaia.edu.br</a>"
+    },
+    {
+      "rotulo": "Unidade",
+      "valor": "Bueno"
+    },
+    {
+      "rotulo": "Titulação",
+      "valor": "bacharelado"
+    },
+    {
+      "rotulo": "Duração",
+      "valor": "4 anos - 8 semestres"
+    },
+    {
+      "rotulo": "Modalidade",
+      "valor": "presencial"
+    },
+    {
+      "rotulo": "Turnos",
+      "valor": "Matutino (8h às 12h) e Noturno (18h30 às 22h)"
+    }
+  ],
+  "acoes": [
+    {
+      "texto": "Inscrever-se",
+      "endereco": "https://www.faculdadearaguaia.edu.br/vestibular-simplificado/inscrever-presencial.php?codevento=280"
+    },
+    {
+      "texto": "Falar com Consultor",
+      "endereco": "https://api.whatsapp.com/send/?phone=62991308095&text=Ol%C3%A1%21+Quero+ser+aluno+da+UniAraguaia..+&type=phone_number&app_absent=0"
+    }
+  ],
+  "blocos": [
+    {
+      "tipo": "texto",
+      "html": "O Curso de Educação Física da UniAraguaia forma profissionais comprometidos com a realidade de saúde e bem-estar. O acadêmico sai capacitado para atuar na pesquisa e intervenção educativa nas diferentes tarefas e dimensões da corporalidade humana, em seu sentido pessoal e social."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "CORPO DOCENTE"
+    },
+    {
+      "tipo": "texto",
+      "html": "<strong> CÉLIO ANTÔNIO DE PAULA JÚNIOR - Coordenação de Curso</strong><br> <a href=\"http://lattes.cnpq.br/3703828349276877\">http://lattes.cnpq.br/3703828349276877</a><br><br> <strong> CAMILA GRASIELE ARAÚJO DE OLIVEIRA</strong><br> <a href=\"http://lattes.cnpq.br/8285298906300811\">http://lattes.cnpq.br/8285298906300811</a><br><br> <strong> ELISA SILVA CORREIA</strong><br> <a href=\"http://lattes.cnpq.br/1288350234071387\">http://lattes.cnpq.br/1288350234071387</a><br><br> <strong> ERICK YURI PASSOS FREITAS</strong><br> <a href=\"http://lattes.cnpq.br/7880195657893352\">http://lattes.cnpq.br/7880195657893352</a><br><br> <strong> LUCAS RAPHAEL BENTO E SILVA</strong><br> <a href=\"http://lattes.cnpq.br/5740390090008809\">http://lattes.cnpq.br/5740390090008809</a>"
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "Matriz curricular"
+    },
+    {
+      "tipo": "matriz",
+      "grupos": [
+        {
+          "titulo": "",
+          "disciplinas": [
+            {
+              "nome": "Anatomia do Movimento Humano",
+              "carga": "72h"
+            },
+            {
+              "nome": "Anatomia do Movimento Humano",
+              "carga": "72h"
+            },
+            {
+              "nome": "Antropologia Social",
+              "carga": "36h"
+            },
+            {
+              "nome": "Atividade Física e Saúde",
+              "carga": "72h"
+            },
+            {
+              "nome": "Bioestátistica",
+              "carga": "36h"
+            },
+            {
+              "nome": "Cinesiologia e Biomecânica",
+              "carga": "72h"
+            },
+            {
+              "nome": "Dança, Ritmo, Movimento e Linguagem Expressiva",
+              "carga": "72h"
+            },
+            {
+              "nome": "Disciplina Optativa L / Humanidade Ética e Cidadania",
+              "carga": "72h"
+            },
+            {
+              "nome": "Disciplina Optativa LL / Bioquímica do Exercício",
+              "carga": "72h"
+            },
+            {
+              "nome": "Educação Física Adaptada",
+              "carga": "36h"
+            },
+            {
+              "nome": "Educação Física e Terceira Idade",
+              "carga": "36h"
+            },
+            {
+              "nome": "Eletiva L - Fund. Metod. do Lazer e da Recreação",
+              "carga": "72h"
+            },
+            {
+              "nome": "Eletiva LL - Aprendizagem e Desenv. Humano",
+              "carga": "72h"
+            },
+            {
+              "nome": "Eletiva LLL - Educação Física, Cultura e Sociedade",
+              "carga": "36h"
+            },
+            {
+              "nome": "Epidemiologia e Saúde Pública",
+              "carga": "36h"
+            },
+            {
+              "nome": "Estágio I (Atividades Esportivas e de Lazer)",
+              "carga": "162h"
+            },
+            {
+              "nome": "Estágio II (Atividades Ligadas às Academias)",
+              "carga": "144h"
+            },
+            {
+              "nome": "Fisiologia e Ética na Educação Física",
+              "carga": "36h"
+            },
+            {
+              "nome": "Fisiologia do Exercício",
+              "carga": "36h"
+            },
+            {
+              "nome": "Fisiologia Humana",
+              "carga": "72h"
+            },
+            {
+              "nome": "Fundamentos Metodológicos da Natação",
+              "carga": "72h"
+            },
+            {
+              "nome": "Fundamentos Metodológicos das Práticas Corporais",
+              "carga": "72h"
+            },
+            {
+              "nome": "Fundamentos Metodológicos do Atletismo",
+              "carga": "90h"
+            },
+            {
+              "nome": "Fundamentos Metodológicos do Basquetebol",
+              "carga": "72h"
+            },
+            {
+              "nome": "Fundamentos Metodológicos do Futbol",
+              "carga": "72h"
+            },
+            {
+              "nome": "Fundamentos Metodológicos do Hanbol",
+              "carga": "72h"
+            },
+            {
+              "nome": "Fundamentos Metodológicos do Voleibol",
+              "carga": "72h"
+            },
+            {
+              "nome": "Fundamentos Metodológicos da Ginástica",
+              "carga": "72h"
+            },
+            {
+              "nome": "Gestão e Marketing Esportivo",
+              "carga": "36h"
+            },
+            {
+              "nome": "Ginástica Laboral",
+              "carga": "36h"
+            },
+            {
+              "nome": "História da Educação Física",
+              "carga": "72h"
+            },
+            {
+              "nome": "Informática Básica",
+              "carga": "36h"
+            },
+            {
+              "nome": "Língua Brasileira de Sinais (Libras)",
+              "carga": "36h"
+            },
+            {
+              "nome": "Língua Portuguesa",
+              "carga": "36h"
+            },
+            {
+              "nome": "Medida e Avaliação em Educação Física e Esportes",
+              "carga": "72h"
+            },
+            {
+              "nome": "Metodologia Científica",
+              "carga": "108h"
+            },
+            {
+              "nome": "Metodologia da Ginástica de Acabemia",
+              "carga": "72h"
+            },
+            {
+              "nome": "Metodologia do Treinamento na Musculação",
+              "carga": "72h"
+            },
+            {
+              "nome": "Nutrição",
+              "carga": "36h"
+            },
+            {
+              "nome": "Nutrição Aplicado ao esporte",
+              "carga": "36h"
+            },
+            {
+              "nome": "Organização de Eventos em Ed. Física/Esportes",
+              "carga": "36h"
+            },
+            {
+              "nome": "Política Educacional Brasileira",
+              "carga": "36h"
+            },
+            {
+              "nome": "Primeiros Socorros",
+              "carga": "36h"
+            },
+            {
+              "nome": "Psicologia do Esporte",
+              "carga": "36h"
+            },
+            {
+              "nome": "Teorias Pedagógicas da Educação Física",
+              "carga": "36h"
+            },
+            {
+              "nome": "Trabalho de conclusão de Curso I (TCCI)",
+              "carga": "36h"
+            },
+            {
+              "nome": "Trabalho de conclusão de Curso II (TCCII)",
+              "carga": "144h"
+            },
+            {
+              "nome": "Treinamento Esportivo",
+              "carga": "72h"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "POR QUE FAZER ESTE CURSO?"
+    },
+    {
+      "tipo": "texto",
+      "html": "No Curso de Bacharelado em Educação Física, da UniAraguaia o TCC será desenvolvido nas últimas fases da formação discente, ou seja, nos últimos períodos, mas articulado ao longo de permanentes estudos durante todo o curso e não exclusivamente, por disciplinas que tenham como objetivo a produção do projeto de pesquisa e levantamento bibliográfico. Os alunos do Curso de Educação Física podem optar entre as seguintes modalidades de trabalho: monografia, produção de artigo científico e projeto didático-pedagógico, seguindo as normas da ABNT."
+    },
+    {
+      "tipo": "texto",
+      "html": "Conhecimento atualizado das demandas educacionais"
+    },
+    {
+      "tipo": "texto",
+      "html": "Equipe docente com qualidade acadêmica (Mestres e Doutores) e do mundo do trabalho."
+    },
+    {
+      "tipo": "titulo",
+      "nivel": 3,
+      "texto": "ESTÁGIO SUPERVISIONADO"
+    },
+    {
+      "tipo": "texto",
+      "html": "Na Educação Física, o estágio ocorre sob orientação e supervisão docente, em espaços profissionais, tais como: instituições esportivas de lazer, iniciação ou treinamento; instituições e/ou programas de atividades físicas e saúde; e/ou em espaços de avaliação e prescrição de exercícios físicos, tal como academias desportivas e de ginástica. As atividades do Estágio Supervisionado envolvem, planejamento, observação, regência e elaboração de relatório de estágio. As disciplinas “Estágio Supervisionado” em Educação Física estão no sétimo e oitavo semestres do curso, totalizando 306 horas."
+    }
+  ]
+}
