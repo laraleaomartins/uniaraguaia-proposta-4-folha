@@ -1,10 +1,9 @@
 @* "Viva a UniAraguaia": cartões que deslizam para o lado, com setas e bolinhas. *@
 <section class="sec" aria-labelledby="h-dest">
-    <p class="sobre-t a">@Textos.DestaquesChapeu</p>
-    <h2 id="h-dest" class="a" style="--d:.08s">@Textos.DestaquesTitulo</h2>
+    <CabecalhoDaSecao Chapeu="@Textos.DestaquesChapeu" Titulo="@Textos.DestaquesTitulo" IdDoTitulo="h-dest" />
     <div class="slides">
         <div class="slides-trilho">
-            @foreach (var (destaque, posicao) in Destaques.Select((destaque, posicao) => (destaque, posicao)))
+            @foreach (var (destaque, posicao) in Destaques.ComPosicao())
             {
                 <article class="slide" aria-label="@string.Format(Textos.NoticiaPosicao, posicao + 1, Destaques.Count)">
                     <img src="@destaque.Imagem" alt="" loading="lazy">

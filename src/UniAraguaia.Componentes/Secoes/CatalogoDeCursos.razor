@@ -1,8 +1,6 @@
 @* Lista de cursos com busca pelo nome e abas por modalidade. Tocar num curso abre a folha de detalhes. *@
 <section class="sec alt" id="cursos" aria-labelledby="h-cursos">
-    <p class="sobre-t a">@Textos.CursosChapeu</p>
-    <h2 id="h-cursos" class="a" style="--d:.08s">@Textos.CursosTitulo</h2>
-    <p class="sub a" style="--d:.14s">@string.Format(Textos.CursosSubtitulo, Catalogo.TotalDeCursos)</p>
+    <CabecalhoDaSecao Chapeu="@Textos.CursosChapeu" Titulo="@Textos.CursosTitulo" IdDoTitulo="h-cursos" Subtitulo="@string.Format(Textos.CursosSubtitulo, Catalogo.TotalDeCursos)" />
     <label class="busca a" style="--d:.2s">
         <Icone Nome="busca" />
         <span class="sr">@Textos.BuscaRotulo</span>

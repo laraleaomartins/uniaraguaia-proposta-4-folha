@@ -1,13 +1,13 @@
 @* "Genuinamente goiana": foto da entrada, texto e os três números principais. *@
 <section class="sec alt inst" aria-labelledby="h-sobre">
-    <p class="sobre-t a">@Textos.InstituicaoChapeu</p>
-    <h2 id="h-sobre" class="a" style="--d:.08s">@Textos.InstituicaoTitulo</h2>
-    <div class="a-rev"><img class="foto-entrada" src="img/predio-com-alunos.webp" alt="@Textos.InstituicaoFotoAlternativo" loading="lazy"></div>
+    <CabecalhoDaSecao Chapeu="@Textos.InstituicaoChapeu" Titulo="@Textos.InstituicaoTitulo" IdDoTitulo="h-sobre" />
+    <div class="a-rev"><img class="foto-entrada" src="@Imagens.PredioComAlunos" alt="@Textos.InstituicaoFotoAlternativo" loading="lazy"></div>
     <p class="a">@Textos.InstituicaoTexto</p>
     <div class="numeros">
-        <div class="a-pop" style="--d:0s"><strong data-num="5">@Textos.SeloNota</strong><span>@Textos.NumeroConceito</span></div>
-        <div class="a-pop" style="--d:.1s"><strong data-num="@TotalDeCursos">@TotalDeCursos</strong><span>@Textos.NumeroCursos</span></div>
-        <div class="a-pop" style="--d:.2s"><strong data-num="@AnoDeFundacao">@AnoDeFundacao</strong><span>@Textos.NumeroFundacao</span></div>
+        @foreach (var (numero, posicao) in Numeros.ComPosicao())
+        {
+            <div class="a-pop" style="--d:@Animacao.Atraso(posicao, 0.1)"><strong data-num="@numero.Valor">@numero.Valor</strong><span>@numero.Rotulo</span></div>
+        }
     </div>
 </section>
 
@@ -15,4 +15,12 @@
     [Parameter, EditorRequired] public int TotalDeCursos { get; set; }
 
     [Parameter, EditorRequired] public int AnoDeFundacao { get; set; }
+
+    /// <summary>Os três números principais: conceito no MEC, total de cursos e ano de fundação.</summary>
+    private (string Valor, string Rotulo)[] Numeros =>
+    [
+        (Textos.SeloNota, Textos.NumeroConceito),
+        (TotalDeCursos.ToString(), Textos.NumeroCursos),
+        (AnoDeFundacao.ToString(), Textos.NumeroFundacao),
+    ];
 }
