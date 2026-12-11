@@ -553,6 +553,7 @@ footer{padding-bottom:calc(104px + env(safe-area-inset-bottom))!important}
 ol.pi-lista{counter-reset:item}ol.pi-lista li{counter-increment:item}
 ol.pi-lista li::before{content:counter(item);transform:none;aspect-ratio:auto;width:auto;top:12px;background:none;border-radius:0;font:600 16px var(--f-ui);color:var(--laranja-t)}
 .pi-img{margin:8px 0 28px}
+.pi-img-larga{width:min(1200px,calc(100vw - 40px));margin-left:calc(50% - min(600px,calc(50vw - 20px)))}
 .pi-img img{display:block;width:100%;height:auto;border-radius:var(--r-folha) var(--r-sm) var(--r-folha) var(--r-sm);box-shadow:var(--sombra)}
 /* cartão com ícone no lugar de imagem que não carrega no oficial: círculo verde com contorno laranja, no cartão branco da proposta 4 */
 .pi-cartao{display:flex;align-items:center;gap:18px;margin:28px 0 16px;padding:18px 22px;background:#fff;border:1px solid var(--linha);border-radius:var(--r-lg) var(--r-sm) var(--r-lg) var(--r-sm);color:var(--tinta);font:800 clamp(19px,3.6vw,23px)/1.2 var(--f-tit);text-decoration:none;transition:transform .25s var(--ease),box-shadow .25s,border-color .25s}
