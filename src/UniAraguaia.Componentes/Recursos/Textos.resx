@@ -178,16 +178,13 @@
     <value>Ingresso 2027</value>
   </data>
   <data name="IngressoTitulo" xml:space="preserve">
-    <value>Quatro formas de entrar</value>
+    <value>Seu caminho até a matrícula</value>
   </data>
   <data name="IngressoSubtitulo" xml:space="preserve">
-    <value>Escolha a sua. A central acompanha você do início ao fim.</value>
+    <value>Quatro formas de entrar. Escolha a sua.</value>
   </data>
   <data name="DocumentosTitulo" xml:space="preserve">
     <value>Documentos para a matrícula</value>
-  </data>
-  <data name="AjudaTitulo" xml:space="preserve">
-    <value>Ficou com dúvida?</value>
   </data>
   <data name="BotaoWhatsApp" xml:space="preserve">
     <value>WhatsApp</value>

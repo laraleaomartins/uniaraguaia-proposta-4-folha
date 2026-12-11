@@ -1,10 +1,10 @@
-@* As formas de entrar, os documentos da matrícula e os contatos para tirar dúvidas. *@
+@* O caminho até a matrícula: as formas de entrar, os documentos e os contatos para tirar dúvidas. *@
 <section class="sec" id="ingresso" aria-labelledby="h-ing">
     <CabecalhoDaSecao Chapeu="@Textos.IngressoChapeu" Titulo="@Textos.IngressoTitulo" IdDoTitulo="h-ing" Subtitulo="@Textos.IngressoSubtitulo" />
-    <ol class="passos">
+    <ol class="trilha">
         @foreach (var (forma, posicao) in Formas.ComPosicao())
         {
-            <li class="passo a" style="--d:@Animacao.Atraso(posicao, 0.08)">
+            <li class="a" style="--d:@Animacao.Atraso(posicao, 0.10)">
                 <span class="ic"><Icone Nome="@forma.Icone" /></span>
                 <div>
                     <h3>@forma.Titulo</h3>
@@ -22,14 +22,11 @@
             }
         </ul>
     </details>
-    <div class="ajuda a">
-        <h3>@Textos.AjudaTitulo</h3>
-        <p>@Instituicao.Horario</p>
-        <div class="bts">
-            <LinkDoSite Link="Instituicao.WhatsAppIngresso.Link" Classe="bt bt-l"><Icone Nome="whatsapp" />@Textos.BotaoWhatsApp</LinkDoSite>
-            <LinkDoSite Link="Instituicao.Telefone" Classe="bt bt-cb"><Icone Nome="fone" />@Textos.BotaoLigar</LinkDoSite>
-        </div>
+    <div class="contato a">
+        <LinkDoSite Link="Instituicao.WhatsAppIngresso.Link" Classe="bt bt-v"><Icone Nome="whatsapp" />@Textos.BotaoWhatsApp</LinkDoSite>
+        <LinkDoSite Link="Instituicao.Telefone" Classe="bt bt-c"><Icone Nome="fone" />@Textos.BotaoLigar</LinkDoSite>
     </div>
+    <p class="conta" style="margin-top:10px">@Instituicao.Horario</p>
 </section>
 
 @code {

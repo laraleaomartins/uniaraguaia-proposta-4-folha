@@ -330,11 +330,6 @@ namespace UniAraguaia.Componentes.Recursos {
         public static string DocumentosTitulo => ResourceManager.GetString("DocumentosTitulo", resourceCulture)!;
 
         /// <summary>
-        ///   Ficou com dúvida?
-        /// </summary>
-        public static string AjudaTitulo => ResourceManager.GetString("AjudaTitulo", resourceCulture)!;
-
-        /// <summary>
         ///   WhatsApp
         /// </summary>
         public static string BotaoWhatsApp => ResourceManager.GetString("BotaoWhatsApp", resourceCulture)!;
