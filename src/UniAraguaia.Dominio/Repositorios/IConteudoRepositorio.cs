@@ -7,9 +7,9 @@ public interface IConteudoRepositorio
 {
     Instituicao ObterInstituicao();
 
-    IReadOnlyList<Noticia> ListarNoticias();
+    IReadOnlyList<Slide> ListarNoticias();
 
-    IReadOnlyList<Destaque> ListarDestaques();
+    IReadOnlyList<Slide> ListarDestaques();
 
     IReadOnlyList<Atalho> ListarAtalhos();
 

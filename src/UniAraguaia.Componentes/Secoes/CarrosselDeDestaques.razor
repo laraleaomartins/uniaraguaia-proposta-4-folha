@@ -1,4 +1,4 @@
-@* "Viva a UniAraguaia": um cartão no centro e os vizinhos nas laterais, com setas e bolinhas (o palco é montado pelo site.js). *@
+@* "Viva a UniAraguaia": uma imagem pronta por cartão (ver README), um cartão no centro e os vizinhos nas laterais, com setas e bolinhas (o palco é montado pelo site.js). *@
 <section class="sec" aria-labelledby="h-dest">
     <CabecalhoDaSecao Chapeu="@Textos.DestaquesChapeu" Titulo="@Textos.DestaquesTitulo" IdDoTitulo="h-dest" />
     <div class="slides">
@@ -6,13 +6,7 @@
             @foreach (var (destaque, posicao) in Destaques.ComPosicao())
             {
                 <article class="slide" aria-label="@string.Format(Textos.NoticiaPosicao, posicao + 1, Destaques.Count)">
-                    <img src="@destaque.Imagem" alt="" loading="lazy">
-                    <div>
-                        <span class="et">@destaque.Etiqueta</span>
-                        <h3>@destaque.Titulo</h3>
-                        <p>@destaque.Texto</p>
-                        <LinkDoSite Link="destaque.Acao">@destaque.Acao.Texto <Icone Nome="seta" /></LinkDoSite>
-                    </div>
+                    <ImagemDoSlide Slide="destaque" Carregamento="lazy" />
                 </article>
             }
         </div>
@@ -30,5 +24,5 @@
 </section>
 
 @code {
-    [Parameter, EditorRequired] public IReadOnlyList<Destaque> Destaques { get; set; } = [];
+    [Parameter, EditorRequired] public IReadOnlyList<Slide> Destaques { get; set; } = [];
 }

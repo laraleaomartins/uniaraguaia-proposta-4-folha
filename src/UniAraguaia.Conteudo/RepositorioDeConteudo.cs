@@ -15,9 +15,9 @@ public sealed class RepositorioDeConteudo : IConteudoRepositorio
 
     public Instituicao ObterInstituicao() => _leitor.Ler<Instituicao>("instituicao.json");
 
-    public IReadOnlyList<Noticia> ListarNoticias() => _leitor.Ler<List<Noticia>>("noticias.json");
+    public IReadOnlyList<Slide> ListarNoticias() => _leitor.Ler<List<Slide>>("noticias.json");
 
-    public IReadOnlyList<Destaque> ListarDestaques() => _leitor.Ler<List<Destaque>>("destaques.json");
+    public IReadOnlyList<Slide> ListarDestaques() => _leitor.Ler<List<Slide>>("destaques.json");
 
     public IReadOnlyList<Atalho> ListarAtalhos() => _leitor.Ler<List<Atalho>>("atalhos.json");
 
